@@ -180,6 +180,8 @@ La estructura modular de ECS hizo que cada integrante pudo asumir la responsabil
 
 Durante el desarrollo enfrentamos varios retos, especialmente relacionados con la curva de aprendizaje y la gestión inicial de la arquitectura ECS. Solucionamos estos desafíos mediante sesiones de capacitación en equipo, revisión de documentación relevante y ejemplos de código, y consultas frecuentes con nuestro mentor.
 
+Creo que en un futuro ya nos va a quedar mucho mas sencillo implementar arquitecturas ECS ya te vimos como implementarlas desde modelos simples hasta llevarlo a un juego real
+
  
 
  
