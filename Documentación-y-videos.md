@@ -174,6 +174,12 @@ Como grupo, creemos que el uso de ECS en el desarrollo de nuestro juego "Galaxia
 
 ## Reflexión
 
+El desarrollo de "Galaxian" utilizando la arquitectura Entity-Component-System (ECS) ha sido una experiencia grande para todo el equipo. A través de este proceso, hemos obtenido varios puntos de aprendizaje, La implementación de la arquitectura ECS fue inicialmente desafiante debido a su diferencia fundamental con los enfoques más tradicionales como la programación orientada a objetos. Sin embargo, este desafío se convirtió en una ventaja significativa. Aprendimos a descomponer problemas complejos en sistemas y componentes más manejables, lo que facilitó la depuración y el desarrollo incremental del juego.
+
+La estructura modular de ECS hizo que cada integrante pudo asumir la responsabilidad de diferentes sistemas y componentes, trabajando de manera autónoma sin interferir con el progreso de los demás. Esto no solo optimizó nuestro flujo de trabajo sino que también redujo significativamente los conflictos de código y mejoró la integración de diversas funcionalidades, lo cual es crucial en un juego que maneja un gran número de objetos simultáneamente. Esto nos permitió añadir más entidades y comportamientos al juego sin comprometer su fluidez o estabilidad.
+
+Durante el desarrollo enfrentamos varios retos, especialmente relacionados con la curva de aprendizaje y la gestión inicial de la arquitectura ECS. Solucionamos estos desafíos mediante sesiones de capacitación en equipo, revisión de documentación relevante y ejemplos de código, y consultas frecuentes con nuestro mentor.
+
  
 
  
