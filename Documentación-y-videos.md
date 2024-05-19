@@ -1,6 +1,6 @@
 ## Proceso de Desarrollo del Proyecto "Galaxian"
 
-### Semana 1: Establecimiento de la Base
+**Semana 1: Establecimiento de la Base**
 
 Objetivos:
 - División de funcionalidades entre los miembros del equipo.
@@ -28,7 +28,7 @@ Logros:
 - Movimiento básico sincronizado de los enemigos.
 - Implementación inicial del disparo de los enemigos.
 
-### Semana 2: Mejoras y Revisión
+**Semana 2: Mejoras y Revisión**
 Objetivos:
  - Continuar el desarrollo de las funcionalidades.
  - Revisión y retroalimentación con el profesor.
@@ -50,7 +50,7 @@ Logros:
  - Implementación de las sugerencias del profesor.
  - Mejora en la usabilidad y claridad del juego.
 
-### Semana 3: Finalización y Distribución
+**Semana 3: Finalización y Distribución**
 Objetivos:
 - Completar todas las funcionalidades restantes.
 - Pruebas finales y corrección de errores.
