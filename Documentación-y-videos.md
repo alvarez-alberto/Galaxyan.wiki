@@ -2,12 +2,12 @@
 
 ### Semana 1: Establecimiento de la Base
 
-#### Objetivos:
+Objetivos:
 - División de funcionalidades entre los miembros del equipo.
 - Construcción de la arquitectura del juego basada en ECS (Entity-Component-System).
 - Implementación de funcionalidades básicas.
 
-#### Actividades:
+Actividades:
 1. **División de Funcionalidades:**
    - Se asignaron tareas específicas a cada miembro del equipo, asegurando una distribución equitativa del trabajo.
    - Las principales funcionalidades a implementar fueron:
@@ -21,7 +21,7 @@
    - Se armó el cascarón de la arquitectura en ECS, basándose en un proyecto base proporcionado en el curso.
    - Se creó la estructura básica del juego, incluyendo la inicialización de sistemas, entidades y componentes.
 
-#### Logros:
+Logros:
 - Fondo de estrellas animado.
 - Nave del jugador moviéndose con las flechas.
 - Disparo de la nave del jugador con una bala visible en la pantalla.
@@ -29,11 +29,11 @@
 - Implementación inicial del disparo de los enemigos.
 
 ### Semana 2: Mejoras y Revisión
-#### Objetivos:
+Objetivos:
  - Continuar el desarrollo de las funcionalidades.
  - Revisión y retroalimentación con el profesor.
  - Implementación de mejoras sugeridas.
-#### Actividades:
+Actividades:
 1. **Desarrollo Continuo:**
    - Se siguió trabajando en las funcionalidades iniciadas en la semana 1, afinando detalles y corrigiendo errores.
 2. **Reunión con el Profesor:**
@@ -46,16 +46,16 @@
    - Texto del Sistema: Modificar la forma en que se actualiza el texto en el sistema.
    - High Score: Establecer un puntaje inicial alto de 5000 de manera global.
 
-#### Logros:
+Logros:
  - Implementación de las sugerencias del profesor.
  - Mejora en la usabilidad y claridad del juego.
 
 ### Semana 3: Finalización y Distribución
-#### Objetivos:
+Objetivos:
 - Completar todas las funcionalidades restantes.
 - Pruebas finales y corrección de errores.
 - Distribución y documentación del juego.
-#### Actividades:
+Actividades:
 1. **Funcionalidades Finales:**
    - Colisiones: Implementación de la detección y respuesta a colisiones entre balas y naves.
    - Pausa del Juego: Añadir la funcionalidad de pausar el juego con un botón de teclado, incluyendo un texto parpadeante que diga "PAUSED".
@@ -69,7 +69,7 @@
    - Subida del juego a la plataforma itch.io.
    - Preparación de la documentación necesaria para el juego, incluyendo instrucciones y notas técnicas.
 
-#### Logros:
+Logros:
 - Juego completo y funcional.
 - Distribución exitosa en itch.io.
 - Documentación completa y detallada del proyecto.
