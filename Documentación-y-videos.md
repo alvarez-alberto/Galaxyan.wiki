@@ -80,13 +80,13 @@ Para el desarrollo de este proyecto se utilizará la arquitectura ECS la cual no
 
 En nuestro caso específico, para realizar la réplica del juego Galaxian proponemos, en una primera versión, la siguiente arquitectura: 
 
-## Entidades: 
+**Entidades:**
 
 * Player: La nave controlada por el jugador. 
 * Enemy: Alienígenas enemigos que vuelan en formaciones y atacan al jugador. 
 * Bullet: Disparos tanto del jugador como de los enemigos. 
 
-## Componentes: 
+**Componentes:**
 
 * Transform: Posición, rotación y escala de una entidad en el mundo. 
 * Velocity: Velocidad y dirección de movimiento de la entidad. 
@@ -99,7 +99,7 @@ En nuestro caso específico, para realizar la réplica del juego Galaxian propon
 * Enemy Spawner:  Como y cuando se den crear los enemigos. 
 * Animation: Animaciones de las entidades. 
 
-## Sistemas: 
+**Sistemas: **
 
 * Input System: Maneja la entrada del jugador y aplica los controles a la nave del jugador. 
 * Movement System: Calcula y aplica el movimiento de las entidades basado en sus componentes de movimiento. 
