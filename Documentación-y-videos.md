@@ -74,7 +74,7 @@ Logros:
 - Distribución exitosa en itch.io.
 - Documentación completa y detallada del proyecto.
 
-## Arquitectura utilizada: Entity-Component-System ECS 
+## Análisis Arquitectura utilizada: Entity-Component-System ECS 
 
 Para el desarrollo de este proyecto se utilizará la arquitectura ECS la cual nos permite tener Entidades compuestas por componentes los cuales son modificados por los sistemas. De esta manera tenemos un patrón arquitectónico que prima la composición sobre la herencia, haciendo que los datos de los componentes guíen el paradigma de programación. La separación de entidades y componentes facilita la reutilización de código, mejora el modularidad y permite una mayor flexibilidad en el desarrollo y la iteración del proyecto. 
 
@@ -109,7 +109,9 @@ En nuestro caso específico, para realizar la réplica del juego Galaxian propon
 * Animation System: Controla las transiciones de las animaciones de las entidades. 
 * Rendering System: Sistema que controla los renderizados de las entidades. 
 
- 
+## Análisis Patrones Usados
+
+## Reflexión
 
  
 
