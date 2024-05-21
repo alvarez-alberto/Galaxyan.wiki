@@ -87,6 +87,7 @@ En nuestro caso específico, para realizar la réplica del juego Galaxian propon
 * Bullet: Disparos tanto del jugador como de los enemigos. 
 
 **Componentes:**
+
 ![Diagrama sin título drawio](https://github.com/alvarez-alberto/Galaxyan/assets/111259182/bbfe7e3a-8507-438d-a5b1-550b030ef3bc)
 
 * Transform: Posición, rotación y escala de una entidad en el mundo. 
@@ -107,6 +108,10 @@ En nuestro caso específico, para realizar la réplica del juego Galaxian propon
 
 **Sistemas:**
 
+* Blink: Parpadeo de los textos y las estrellas de fondo.
+* CardSlice: Movimiento del intro del juego.
+* EnemyScreenBounce: Limite de los enemigos en su movimiento aplicando el movimiento de lado a lado de los enemigos
+* EnemyShoot: disparo ocasional de los enemigos
 * Input System: Maneja la entrada del jugador y aplica los controles a la nave del jugador. 
 * Movement System: Calcula y aplica el movimiento de las entidades basado en sus componentes de movimiento. 
 * Collision System: Detecta y resuelve las colisiones entre entidades, aplicando daño y eliminando entidades según corresponda. 
