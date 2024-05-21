@@ -87,19 +87,25 @@ En nuestro caso específico, para realizar la réplica del juego Galaxian propon
 * Bullet: Disparos tanto del jugador como de los enemigos. 
 
 **Componentes:**
+![Diagrama sin título drawio](https://github.com/alvarez-alberto/Galaxyan/assets/111259182/bbfe7e3a-8507-438d-a5b1-550b030ef3bc)
 
 * Transform: Posición, rotación y escala de una entidad en el mundo. 
 * Velocity: Velocidad y dirección de movimiento de la entidad. 
-* Health: Puntos de vida de la entidad. 
-* Damage: Daño infligido por la entidad. 
+* Blink: Parpadeo de las estrellas de fondo y los titulos "Pause", "GameOver" .
+* BulletState: Estado de la bala encima de jugador "InCannon".
+* CardSlice: Movimiento texto de abajo arriba.
+* ScoreText y HighScore: Textos con el puntaje actual y el higscore.
 * Input Command: Componente que maneja la entrada del jugador. 
+* ExplosionState: Estado explosion.
+* Level State: Control de nivel
 * Enemy state: Estado del enemigo. 
 * Player state: Estado del jugador. 
 * Surface: Superficie de las entidades, como debe renderizarse. 
 * Enemy Spawner:  Como y cuando se den crear los enemigos. 
+* EnemyBulletSpwaner: Creacion de la bala
 * Animation: Animaciones de las entidades. 
 
-**Sistemas: **
+**Sistemas:**
 
 * Input System: Maneja la entrada del jugador y aplica los controles a la nave del jugador. 
 * Movement System: Calcula y aplica el movimiento de las entidades basado en sus componentes de movimiento. 
